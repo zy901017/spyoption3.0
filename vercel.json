@@ -1,0 +1,29 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/health",
+      "destination": "/api/health.js"
+    },
+    {
+      "source": "/api/market/spx",
+      "destination": "/api/market-spx.js"
+    },
+    {
+      "source": "/api/market/vix",
+      "destination": "/api/market-vix.js"
+    },
+    {
+      "source": "/api/market/all",
+      "destination": "/api/market-all-v6.js"
+    },
+    {
+      "source": "/api/gex/major-levels",
+      "destination": "/api/gex-major-levels.js"
+    },
+    {
+      "source": "/api/data-sources/status",
+      "destination": "/api/data-sources-status.js"
+    }
+  ]
+}
+
